@@ -1,6 +1,8 @@
 # Segno e spazio
 
-Laboratorio per costruire, rappresentare e comunicare: disegno tecnico, geometria, grafici e algoritmi.
+
+
+Laboratorio per costruire, rappresentare e comunicare: disegno tecnico, geometria, grafici e algoritmi e altro ancora
 
 Pagine statiche, senza dipendenze esterne e senza raccolta di dati. Si parte da `index.html`.
 
