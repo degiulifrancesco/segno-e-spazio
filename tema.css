@@ -1,0 +1,53 @@
+/* Segno e spazio: palette "Ardesia e avorio".
+   Unico punto da modificare per i colori dell'interfaccia di tutte le pagine.
+   I colori con significato didattico (assi, facce, raggi, quote, carte, grafici)
+   restano nei singoli laboratori e non dipendono da questo file. */
+
+:root{
+  color-scheme:only light;
+
+  /* superfici */
+  --color-header:#405766;
+  --color-background:#E9EDEF;
+  --color-panel:#F2F4F4;
+  --color-paper:#FCFBF7;
+  --color-viewport-3d:#DFE7EB;
+  --color-viewport-3d-light:#EDF1F3;   /* estremo chiaro del gradiente e alone delle scritte nel 3D */
+
+  /* testi */
+  --color-text:#26343D;
+  --color-text-secondary:#516570;
+  --color-text-inverse:#F8FAFA;
+
+  /* pulsanti e selezioni */
+  --color-button:#FAFAF8;
+  --color-button-hover:#E1E9EB;
+  --color-selection:#E9D9B9;
+  --color-selection-soft:#EFE6D3;      /* fascia finale della home: stessa tinta, piu tenue */
+  --color-selection-border:#7D7052;    /* contorno della selezione, almeno 3:1 */
+
+  /* azioni e comandi */
+  --color-accent:#397875;
+  --color-accent-hover:#2E6361;
+  --color-control:var(--color-accent);
+  --color-focus:var(--color-accent);
+
+  /* linee */
+  --color-border:#CDD5D9;              /* divisori */
+  --color-border-button:#A9B6BD;
+  --color-border-field:#748690;        /* campi e menu, almeno 3:1 */
+}
+
+/* sull'ardesia il verde non si leggerebbe: il focus passa al sabbia */
+header{--color-focus:var(--color-selection)}
+
+input:hover{--color-control:var(--color-accent-hover)}
+
+/* azioni principali */
+button.pri{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-text-inverse)}
+button.pri:hover:not(:disabled){background:var(--color-accent-hover);border-color:var(--color-accent-hover)}
+
+/* dalla stampante esce sempre il foglio bianco */
+@media print{
+  :root{--color-background:#fff;--color-panel:#fff;--color-paper:#fff}
+}
