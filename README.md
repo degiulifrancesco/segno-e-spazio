@@ -9,6 +9,7 @@ Pagine statiche, senza dipendenze esterne e senza raccolta di dati. Si parte da 
 | File | Laboratorio |
 |---|---|
 | `index.html` | Home |
+| `tema.css` | Palette "Ardesia e avorio", condivisa da tutte le pagine |
 | `trasformazioni.html` | Movimenti, mandala, frattali, proiezione e sezione, sviluppo |
 | `costruzioni-geometriche.html` | 55 costruzioni passo passo (anche archi, sezione aurea, formati A), tavole A4 |
 | `lettering.html` | Anatomia delle lettere, spaziatura, font da disegnare ed esportare |
@@ -34,6 +35,10 @@ Pagine statiche, senza dipendenze esterne e senza raccolta di dati. Si parte da 
 ## Aggiornare
 
 Sostituisci il file con la nuova versione, lasciando lo stesso nome. I collegamenti e il Google Sites non cambiano.
+
+## Colori
+
+I colori dell'interfaccia si cambiano solo in `tema.css`, che deve stare nella stessa cartella delle pagine. I colori con significato didattico (assi, facce, raggi, quote, carte, grafici) restano nei singoli laboratori. Il tema è sempre chiaro. Le tavole sono avorio a schermo e bianche in stampa ed esportazione.
 
 ## Aggiungere un laboratorio
 
